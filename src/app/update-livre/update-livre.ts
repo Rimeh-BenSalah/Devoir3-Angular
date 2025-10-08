@@ -24,7 +24,7 @@ export class UpdateLivre  implements OnInit{
   }
   updateLivre()
   { 
-    //console.log(this.currentProduit);
+    //console.log(this.currentLivre);
     this.livreService.updateLivre(this.currentLivre);
     this.router.navigate(['livres']);
   }
